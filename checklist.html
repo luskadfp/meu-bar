@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checklist — Meu Bar</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header><h1>✅ Meu checklist</h1></header>
+<main>
+  <p class="meta" id="prog"></p>
+  <div class="barra"><div id="barra"></div></div>
+  <div class="row">
+    <input id="nova" placeholder="Nova seção (ex: Estoque, Troca de turno)" style="flex:1">
+    <button class="btn gold" onclick="addSec()">Criar seção</button>
+    <button class="btn" onclick="reset()">Desmarcar tudo</button>
+  </div>
+  <div id="secs"></div>
+</main>
+<nav>
+  <a href="index.html">📖 Carta</a>
+  <a href="favoritos.html">⭐ Favoritos</a>
+  <a class="on" href="checklist.html">✅ Checklist</a>
+  <a href="pdf.html">📄 PDF</a>
+</nav>
+<script src="assets/drinks.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

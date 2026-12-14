@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carta original (PDF) — Meu Bar</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header><h1>📄 Carta original</h1></header>
+<main>
+  <p class="meta" id="titulo">Carregando o PDF…</p>
+  <div class="row">
+    <a class="btn gold" id="abrir" target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <a class="btn" id="baixar" download="carta-de-drinks.pdf">Baixar PDF</a>
+  </div>
+  <p class="meta">Os links "Ver no PDF" dos drinks abrem esta página já na página certa do documento.</p>
+  <iframe id="quadro" title="Carta de Drinks"></iframe>
+  <div class="aviso">Se o quadro acima ficar em branco, toque em "Abrir em tela cheia".</div>
+</main>
+<nav>
+  <a href="index.html">📖 Carta</a>
+  <a href="favoritos.html">⭐ Favoritos</a>
+  <a href="checklist.html">✅ Checklist</a>
+  <a class="on" href="pdf.html">📄 PDF</a>
+</nav>
+<script src="assets/carta-de-drinks.js"></script>
+<script src="assets/drinks.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  abrirPdf('quadro','titulo','abrir','Carta de Drinks');
+  document.getElementById('baixar').href = window.SITE_PDF || 'assets/carta-de-drinks.pdf';
+</script>
+</body></html>
