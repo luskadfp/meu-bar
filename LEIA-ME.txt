@@ -1,0 +1,46 @@
+MEU BAR — SITE DA CARTA DE DRINKS
+=================================
+
+ENDEREÇO DO SITE
+----------------
+https://luskadfp.github.io/meu-bar/
+
+Pode abrir no celular. Salve na tela de início para virar um atalho igual a um app.
+
+O QUE TEM AQUI
+--------------
+index.html       A carta, com busca e filtros por categoria e por método.
+drink.html       Página de um drink (aberta pelo link de cada card).
+favoritos.html   Os drinks que você marcou com estrela.
+checklist.html   Seu checklist pessoal do bar (criar, renomear, editar, apagar).
+pdf.html         A carta original em PDF, embutida.
+assets/          Estilo, dados das receitas e o PDF dentro de carta-de-drinks.js.
+servidor-local.bat  Sobe um servidor local no Windows, sem precisar de internet.
+
+COMO VER NO COMPUTADOR, SEM INTERNET
+------------------------------------
+Opção 1: abra o index.html com dois cliques.
+Opção 2 (completa): dois cliques no servidor-local.bat e abra http://localhost:8000
+
+O QUE FICA SALVO, E ONDE
+------------------------
+Favoritos, checklist e anotações ficam salvos no navegador do aparelho em que
+você usa o site (no seu celular, no seu computador). Eles não sobem para a
+internet e não aparecem em outros aparelhos. Se você limpar os dados de
+navegação do aparelho, eles se perdem.
+
+O QUE FALTA PARA VIRAR UM APP DE VERDADE
+----------------------------------------
+  * Conta de usuário, para o checklist valer em qualquer aparelho.
+  * Fotos dos drinks.
+  * Custo por receita e ficha técnica (preço, dosagem, CMV).
+  * Modo de edição das receitas dentro do próprio site.
+Quando quiser, é só pedir.
+
+OBSERVAÇÕES SOBRE AS RECEITAS
+-----------------------------
+As receitas vieram do seu PDF. Fiz três ajustes de escrita:
+  * Soda Italiana: o PDF dizia "159 ml", entendi como 150 ml.
+  * "maça" virou "maçã" e "prosseco" virou "prosecco".
+  * Mojito: o preparo cita açúcar, mas a lista de ingredientes só tem xarope.
+    Deixei como está no PDF. Vale conferir a receita.
